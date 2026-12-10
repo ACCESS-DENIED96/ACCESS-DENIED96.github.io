@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Joshua D. Zuniega — E-Commerce Store Manager & Full-Stack Virtual Assistant. Interactive resume showcasing Etsy, Shopify, eBay, Amazon FBA, full-stack web development, QA analytics, creative design, and lead generation." />
+  <title>Joshua D. Zuniega — Classic Navy Resume</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Joshua D. Zuniega Home">
+        <img class="brand-avatar" src="assets/profile-avatar.jpg" alt="Joshua D. Zuniega" width="36" height="36" />
+        <span class="brand-text">
+          <span class="brand-name">Joshua D. Zuniega</span>
+          <span class="brand-role">E-Commerce &amp; Full-Stack VA</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#competencies">Competencies</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#tools">Tools</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="variant-switcher" role="navigation" aria-label="Design variations">
+          <a class="variant-pill" href="index.html">Bento</a>
+          <a class="variant-pill is-current" href="variant-classic.html" aria-current="page">Classic</a>
+          <a class="variant-pill" href="variant-editorial.html">Editorial</a>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="btn btn-outline btn-sm print-btn" id="print-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span>Print / Save PDF</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <div class="mobile-variants">
+          <span class="mobile-variants-label">Layout Variations</span>
+          <div class="variant-switcher variant-switcher-mobile">
+            <a class="variant-pill" href="index.html">Bento Studio</a>
+            <a class="variant-pill is-current" href="variant-classic.html" aria-current="page">Classic Navy</a>
+            <a class="variant-pill" href="variant-editorial.html">Editorial Split</a>
+          </div>
+        </div>
+        <a href="#competencies">Core Competencies</a>
+        <a href="#ecosystem">Ecosystem Architecture</a>
+        <a href="#tools">Technical Tool Stack</a>
+        <a href="#experience">Work History</a>
+        <a href="#contact">Contact</a>
+        <button class="btn btn-primary btn-full mobile-print-btn" type="button" data-print-trigger>
+          Print / Save PDF
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Available for Remote Roles &bull; Philippines</span>
+          </div>
+
+          <div class="hero-identity">
+            <img class="hero-avatar" src="assets/profile-avatar.jpg" alt="Portrait of Joshua D. Zuniega" width="84" height="84" />
+            <div>
+              <h1 class="hero-title">Joshua D. Zuniega</h1>
+              <p class="hero-subtitle">E-Commerce Store Manager &amp; Full-Stack Virtual Assistant</p>
+            </div>
+          </div>
+
+          <p class="hero-summary">
+            End-to-end operator bridging multi-marketplace e-commerce growth (Etsy, Shopify, eBay, Amazon FBA) with full-stack web development, rigorous QA analytics, commercial design &amp; video production, and B2B lead generation infrastructure.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="mailto:zuniegajoshua2@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span>Email Me</span>
+            </a>
+
+            <a class="btn btn-secondary" href="https://wa.me/639367705394" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+
+            <a class="btn btn-secondary" href="https://www.facebook.com/juswanumber1" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+              <span>Facebook</span>
+            </a>
+
+            <a class="btn btn-ghost-light" href="#experience">
+              <span>View Work History</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-quick-copy">
+            <button class="copy-chip" type="button" data-copy="zuniegajoshua2@gmail.com" aria-label="Copy email address zuniegajoshua2@gmail.com">
+              <span class="mono">zuniegajoshua2@gmail.com</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+            </button>
+
+            <button class="copy-chip" type="button" data-copy="+639367705394" aria-label="Copy WhatsApp number +639367705394">
+              <span class="mono">+639367705394</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+            </button>
+
+            <button class="copy-chip" type="button" data-copy="https://www.facebook.com/juswanumber1" aria-label="Copy Facebook profile link">
+              <span class="mono">fb.com/juswanumber1</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Career Snapshot">
+          <div class="hero-card-header">
+            <span class="hero-card-badge">CAREER SNAPSHOT</span>
+            <span class="hero-card-years mono">2019 &ndash; 2026</span>
+          </div>
+
+          <div class="snapshot-grid">
+            <div class="snapshot-stat">
+              <span class="stat-value">7+ Years</span>
+              <span class="stat-label">Cross-Functional Experience</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="stat-value">9</span>
+              <span class="stat-label">Client Engagements</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="stat-value">4</span>
+              <span class="stat-label">Major Marketplaces</span>
+              <span class="stat-note">Etsy &middot; Shopify &middot; eBay &middot; Amazon</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="stat-value">23+</span>
+              <span class="stat-label">Tools &amp; Technologies</span>
+              <span class="stat-note">SEO, Automation, Code &amp; Media</span>
+            </div>
+          </div>
+
+          <div class="hero-card-footer">
+            <span class="dot-tag">Full-Time &amp; Part-Time</span>
+            <span class="dot-tag">End-to-End Store Ops</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Core Competencies -->
+    <section class="section" id="competencies">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">01 / Capabilities</span>
+          <h2>Core Competencies</h2>
+          <p>Four integrated pillars supporting storefront growth, technical execution, creative assets, and B2B market operations.</p>
+        </div>
+
+        <div class="competencies-grid">
+          <article class="card competency-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3>E-Commerce &amp; Store Management</h3>
+            <ul class="bullet-list">
+              <li><strong>Etsy &amp; Shopify Strategy:</strong> Comprehensive store operations, advanced product research, active listing optimization, and order fulfillment workflows via Printify and Printful.</li>
+              <li><strong>eBay Dropshipping:</strong> Full store setup, product sourcing, automated price tracking, and continuous inventory management.</li>
+              <li><strong>Amazon FBA Operations:</strong> Specialized keyword optimization, precise tracking, and comprehensive order management protocols.</li>
+            </ul>
+          </article>
+
+          <article class="card competency-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Web Development &amp; QA Analytics</h3>
+            <ul class="bullet-list">
+              <li><strong>Full-Stack Coding:</strong> Robust front-end and back-end development utilizing HTML, CSS, JavaScript, PHP, Laravel, and Python.</li>
+              <li><strong>Quality Assurance:</strong> Rigorous test case creation, bug tracking, regression and exploratory testing, UI validation, and multi-device cross-platform audits.</li>
+              <li><strong>Documentation &amp; Workflow:</strong> Expert user scenario mapping, error escalation tracking, and visual Figma verification.</li>
+            </ul>
+          </article>
+
+          <article class="card competency-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 19 7-7 3 3-7 7-3-3z"/>
+                <path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                <path d="m2 2 7.586 7.586"/>
+                <circle cx="11" cy="11" r="2"/>
+              </svg>
+            </div>
+            <h3>Digital Design &amp; Print-on-Demand</h3>
+            <ul class="bullet-list">
+              <li><strong>Graphic Asset Creation:</strong> Custom high-converting T-shirt designs, tailored brand logos, and striking product listings using Adobe Photoshop.</li>
+              <li><strong>Image &amp; Media Editing:</strong> Advanced photo editing, precise background removal, and professional mockups.</li>
+              <li><strong>Video Production:</strong> Cinematic post-production and editing using Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro.</li>
+            </ul>
+          </article>
+
+          <article class="card competency-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3>Lead Generation &amp; Market Operations</h3>
+            <ul class="bullet-list">
+              <li><strong>Client Prospecting:</strong> Data-driven B2B prospecting, target market research, and high-impact lead conversion workflows.</li>
+              <li><strong>Web Scraping &amp; Sourcing:</strong> Automated extraction of contact information, website data, locations, and social profiles.</li>
+              <li><strong>Technical Infrastructure:</strong> Advanced cold email deliverability setup including DKIM, DMARC, and SPF configurations.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive E-Commerce Ecosystem Architecture -->
+    <section class="section section-alt" id="ecosystem">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">02 / Systems Thinking</span>
+          <h2>E-Commerce Ecosystem &amp; Architecture Integrations</h2>
+          <p>Select any node below to inspect how sourcing automation, central store operations, and creative/technical development connect.</p>
+        </div>
+
+        <div class="ecosystem-shell card reveal">
+          <div class="ecosystem-diagram" role="tablist" aria-label="Ecosystem Architecture Stages">
+            <button class="eco-node" type="button" role="tab" aria-selected="false" data-eco="sourcing">
+              <span class="eco-node-kicker">Upstream Pipeline</span>
+              <span class="eco-node-title">Sourcing &amp; Automation</span>
+            </button>
+
+            <div class="eco-connector" aria-hidden="true">
+              <span class="eco-line"></span>
+              <span class="eco-arrow">&rarr;</span>
+            </div>
+
+            <button class="eco-node eco-node-core is-active" type="button" role="tab" aria-selected="true" data-eco="operations">
+              <span class="eco-node-kicker">Central Hub</span>
+              <span class="eco-node-title">STORE OPERATIONS</span>
+            </button>
+
+            <div class="eco-connector eco-connector-reverse" aria-hidden="true">
+              <span class="eco-arrow">&larr;</span>
+              <span class="eco-line"></span>
+            </div>
+
+            <button class="eco-node" type="button" role="tab" aria-selected="false" data-eco="design">
+              <span class="eco-node-kicker">Growth &amp; Stack</span>
+              <span class="eco-node-title">Design &amp; Development</span>
+            </button>
+          </div>
+
+          <div class="eco-detail-panel" id="eco-detail-panel" role="tabpanel" aria-live="polite">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Tool Stack & Proficiency -->
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">03 / Technical Ecosystem</span>
+          <h2>Technical Tool Stack &amp; Proficiency Breakdown</h2>
+          <p>Production-tested platforms across marketplace SEO, dropshipping automation, creative media, full-stack engineering, and CRM operations.</p>
+        </div>
+
+        <div class="tools-layout">
+          <!-- Proficiency Bars -->
+          <div class="card proficiency-card reveal">
+            <h3 class="subsection-title">Proficiency Breakdown</h3>
+            <div class="proficiency-list" id="proficiency-list">
+              <div class="proficiency-item" data-level="95">
+                <div class="proficiency-meta">
+                  <span>SEO &amp; Market Research</span>
+                  <span class="mono">95%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="SEO and Market Research proficiency">
+                  <div class="progress-fill" style="--target-width: 95%"></div>
+                </div>
+              </div>
+
+              <div class="proficiency-item" data-level="91">
+                <div class="proficiency-meta">
+                  <span>Dropshipping Automation</span>
+                  <span class="mono">91%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100" aria-label="Dropshipping Automation proficiency">
+                  <div class="progress-fill" style="--target-width: 91%"></div>
+                </div>
+              </div>
+
+              <div class="proficiency-item" data-level="88">
+                <div class="proficiency-meta">
+                  <span>Creative Media &amp; UI Design</span>
+                  <span class="mono">88%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Creative Media and UI Design proficiency">
+                  <div class="progress-fill" style="--target-width: 88%"></div>
+                </div>
+              </div>
+
+              <div class="proficiency-item" data-level="85">
+                <div class="proficiency-meta">
+                  <span>Lead Gen &amp; Infrastructure</span>
+                  <span class="mono">85%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Lead Gen and Infrastructure proficiency">
+                  <div class="progress-fill" style="--target-width: 85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Searchable & Filterable Tool Explorer -->
+          <div class="card tools-explorer-card reveal">
+            <div class="tools-controls">
+              <div class="search-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"/>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <label class="sr-only" for="tool-search">Search tools and technologies</label>
+                <input id="tool-search" type="search" placeholder="Search tools (e.g. eRank, AutoDS, Laravel, Figma)..." autocomplete="off" />
+              </div>
+
+              <div class="filter-pills" id="tool-filters" role="group" aria-label="Filter tools by category">
+                <button class="filter-pill is-active" type="button" data-tool-cat="all">All</button>
+                <button class="filter-pill" type="button" data-tool-cat="seo">E-Commerce &amp; SEO</button>
+                <button class="filter-pill" type="button" data-tool-cat="dropshipping">Dropshipping &amp; Automation</button>
+                <button class="filter-pill" type="button" data-tool-cat="creative">Creative &amp; Media</button>
+                <button class="filter-pill" type="button" data-tool-cat="operations">Operations &amp; Lead Gen</button>
+                <button class="filter-pill" type="button" data-tool-cat="dev">Dev &amp; Infrastructure</button>
+              </div>
+            </div>
+
+            <div class="tools-groups" id="tools-groups">
+              <!-- Populated by script.js -->
+            </div>
+
+            <p class="empty-state" id="tools-empty" hidden>
+              No matching tools found. Try clearing your search or switching categories.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Work History -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">04 / Track Record</span>
+          <h2>Professional Work History</h2>
+          <p>Seven-plus years of client engagements across e-commerce store management, keyword strategy, web development, media production, and operations.</p>
+        </div>
+
+        <div class="experience-toolbar reveal">
+          <div class="filter-pills" id="exp-filters" role="group" aria-label="Filter experience by specialty">
+            <button class="filter-pill is-active" type="button" data-exp-cat="all">All Roles</button>
+            <button class="filter-pill" type="button" data-exp-cat="ecommerce">E-Commerce &amp; SEO</button>
+            <button class="filter-pill" type="button" data-exp-cat="web-media">Web Dev &amp; Media</button>
+            <button class="filter-pill" type="button" data-exp-cat="lead-data">Lead Gen &amp; Data</button>
+            <button class="filter-pill" type="button" data-exp-cat="operations">Operations</button>
+          </div>
+          <span class="exp-count mono" id="exp-count">Showing 9 of 9 roles</span>
+        </div>
+
+        <div class="timeline" id="experience-timeline">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading contact-heading-row reveal">
+          <img class="contact-avatar" src="assets/profile-avatar.jpg" alt="Joshua D. Zuniega" width="52" height="52" />
+          <div>
+            <span class="section-eyebrow">05 / Get In Touch</span>
+            <h2>Let&rsquo;s Work Together</h2>
+            <p>Open for full-time, part-time, and specialized project engagements across e-commerce management, full-stack web support, and operations.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <article class="card contact-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </div>
+            <h3>Email</h3>
+            <p class="contact-value mono">zuniegajoshua2@gmail.com</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:zuniegajoshua2@gmail.com">Send Email</a>
+              <button class="btn btn-outline btn-sm" type="button" data-copy="zuniegajoshua2@gmail.com">Copy</button>
+            </div>
+          </article>
+
+          <article class="card contact-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </div>
+            <h3>WhatsApp</h3>
+            <p class="contact-value mono">+639367705394</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-sm" href="https://wa.me/639367705394" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+              <button class="btn btn-outline btn-sm" type="button" data-copy="+639367705394">Copy</button>
+            </div>
+          </article>
+
+          <article class="card contact-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </div>
+            <h3>Facebook</h3>
+            <p class="contact-value mono">fb.com/juswanumber1</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-sm" href="https://www.facebook.com/juswanumber1" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+              <button class="btn btn-outline btn-sm" type="button" data-copy="https://www.facebook.com/juswanumber1">Copy</button>
+            </div>
+          </article>
+
+          <article class="card contact-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h3>Location</h3>
+            <p class="contact-value">Philippines</p>
+            <p class="contact-note">Remote-ready &bull; Flexible across US, UK, EU, and APAC time zones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Joshua D. Zuniega. Interactive Resume &amp; Skills Portfolio.</p>
+      <a class="back-to-top" href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

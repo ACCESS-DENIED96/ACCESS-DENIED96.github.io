@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Joshua D. Zuniega — Dark Bento Studio Resume Variation. E-Commerce Store Manager & Full-Stack Virtual Assistant." />
+  <title>Joshua D. Zuniega — Bento Studio Resume</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="variant-bento.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <img class="brand-avatar" src="assets/profile-avatar.jpg" alt="Joshua D. Zuniega" width="34" height="34" />
+        <span class="brand-meta">
+          <span class="brand-name">Joshua D. Zuniega</span>
+          <span class="brand-sub">Bento Studio View</span>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="Section links">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#tools">Tool Matrix</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="variant-switcher" role="navigation" aria-label="Design variations">
+          <a class="variant-pill is-current" href="index.html" aria-current="page">Bento</a>
+          <a class="variant-pill" href="variant-classic.html">Classic</a>
+          <a class="variant-pill" href="variant-editorial.html">Editorial</a>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="btn btn-outline btn-sm print-btn" id="print-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span>Print / Save PDF</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="mobile-drawer-inner">
+        <span class="drawer-label">Layout Variations</span>
+        <div class="variant-switcher">
+          <a class="variant-pill is-current" href="index.html" aria-current="page">Bento Studio</a>
+          <a class="variant-pill" href="variant-classic.html">Classic Navy</a>
+          <a class="variant-pill" href="variant-editorial.html">Editorial Split</a>
+        </div>
+        <nav class="mobile-links" aria-label="Mobile sections">
+          <a href="#capabilities">Capabilities</a>
+          <a href="#tools">Tool Matrix</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn-primary btn-full" type="button" data-print-trigger>Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container studio-main">
+    <!-- Bento Hero Grid -->
+    <section class="bento-hero" aria-label="Profile overview">
+      <article class="bento-tile bento-hero-primary">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Available for Remote Roles &bull; Philippines</span>
+        </div>
+
+        <div class="hero-profile-row">
+          <img class="bento-avatar" src="assets/profile-avatar.jpg" alt="Portrait of Joshua D. Zuniega" width="84" height="84" />
+          <div>
+            <h1>Joshua D. Zuniega</h1>
+            <p class="role-line">E-Commerce Store Manager &amp; Full-Stack Virtual Assistant</p>
+          </div>
+        </div>
+
+        <p class="hero-bio">
+          End-to-end operator bridging multi-marketplace e-commerce growth (Etsy, Shopify, eBay, Amazon FBA) with full-stack web development, rigorous QA analytics, commercial design &amp; video production, and B2B lead generation infrastructure.
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="btn btn-primary" href="mailto:zuniegajoshua2@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            <span>Email Me</span>
+          </a>
+
+          <a class="btn btn-ghost" href="https://wa.me/639367705394" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+
+          <a class="btn btn-ghost" href="https://www.facebook.com/juswanumber1" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+            <span>Facebook</span>
+          </a>
+        </div>
+      </article>
+
+      <div class="bento-hero-side">
+        <article class="bento-tile metrics-tile">
+          <div class="tile-header">
+            <span class="tile-kicker mono">METRICS / 2019–2026</span>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric-cell">
+              <span class="metric-val">7+ Years</span>
+              <span class="metric-lbl">Experience</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val">9</span>
+              <span class="metric-lbl">Client Roles</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val">4</span>
+              <span class="metric-lbl">Marketplaces</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val">23+</span>
+              <span class="metric-lbl">Core Tools</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="bento-tile channels-tile">
+          <div class="tile-header">
+            <span class="tile-kicker mono">DIRECT CHANNELS</span>
+          </div>
+          <div class="channel-list">
+            <div class="channel-row">
+              <a class="channel-link mono" href="mailto:zuniegajoshua2@gmail.com">zuniegajoshua2@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="zuniegajoshua2@gmail.com">Copy</button>
+            </div>
+            <div class="channel-row">
+              <a class="channel-link mono" href="https://wa.me/639367705394" target="_blank" rel="noopener noreferrer">+639367705394 (WhatsApp)</a>
+              <button class="copy-btn" type="button" data-copy="+639367705394">Copy</button>
+            </div>
+            <div class="channel-row">
+              <a class="channel-link mono" href="https://www.facebook.com/juswanumber1" target="_blank" rel="noopener noreferrer">facebook.com/juswanumber1</a>
+              <button class="copy-btn" type="button" data-copy="https://www.facebook.com/juswanumber1">Copy</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Capabilities & Ecosystem Bento Row -->
+    <section class="bento-section" id="capabilities">
+      <div class="section-head">
+        <span class="mono section-kicker">01 / CAPABILITIES &amp; ARCHITECTURE</span>
+        <h2>Core Competencies &amp; Ecosystem</h2>
+      </div>
+
+      <div class="bento-dual-grid">
+        <!-- Interactive Competency Tabs -->
+        <article class="bento-tile">
+          <div class="tile-header">
+            <span class="tile-kicker mono">PILLAR EXPLORER</span>
+          </div>
+          <div class="tab-bar" id="comp-tabs" role="tablist" aria-label="Core Competencies">
+            <!-- Populated by variant-bento.js -->
+          </div>
+          <div class="tab-panel" id="comp-panel" role="tabpanel" aria-live="polite">
+            <!-- Populated by variant-bento.js -->
+          </div>
+        </article>
+
+        <!-- Interactive Ecosystem -->
+        <article class="bento-tile">
+          <div class="tile-header">
+            <span class="tile-kicker mono">E-COMMERCE ECOSYSTEM</span>
+          </div>
+          <div class="eco-switcher" role="tablist" aria-label="Ecosystem Nodes">
+            <button class="eco-pill" type="button" role="tab" aria-selected="false" data-eco="sourcing">Sourcing &amp; Automation</button>
+            <button class="eco-pill is-active" type="button" role="tab" aria-selected="true" data-eco="operations">STORE OPERATIONS</button>
+            <button class="eco-pill" type="button" role="tab" aria-selected="false" data-eco="design">Design &amp; Development</button>
+          </div>
+          <div class="eco-panel" id="eco-panel" role="tabpanel" aria-live="polite">
+            <!-- Populated by variant-bento.js -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Proficiency & Searchable Tool Matrix -->
+    <section class="bento-section" id="tools">
+      <div class="section-head">
+        <span class="mono section-kicker">02 / TECHNICAL MATRIX</span>
+        <h2>Proficiency &amp; Tool Stack</h2>
+      </div>
+
+      <div class="tools-bento-grid">
+        <article class="bento-tile">
+          <div class="tile-header">
+            <span class="tile-kicker mono">PROFICIENCY METERS</span>
+          </div>
+          <div class="meter-list" id="meter-list">
+            <!-- Populated by variant-bento.js -->
+          </div>
+        </article>
+
+        <article class="bento-tile">
+          <div class="tools-toolbar">
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <label class="sr-only" for="tool-search">Search tools</label>
+              <input id="tool-search" type="search" placeholder="Search tools (e.g. eRank, AutoDS, Laravel, Figma)..." autocomplete="off" />
+            </div>
+            <div class="pill-row" id="tool-filters" role="group" aria-label="Tool category filter">
+              <button class="filter-pill is-active" type="button" data-tool-cat="all">All</button>
+              <button class="filter-pill" type="button" data-tool-cat="seo">E-Commerce &amp; SEO</button>
+              <button class="filter-pill" type="button" data-tool-cat="dropshipping">Dropshipping</button>
+              <button class="filter-pill" type="button" data-tool-cat="creative">Creative</button>
+              <button class="filter-pill" type="button" data-tool-cat="operations">Ops &amp; Lead Gen</button>
+              <button class="filter-pill" type="button" data-tool-cat="dev">Dev &amp; Infra</button>
+            </div>
+          </div>
+
+          <div class="tools-groups" id="tools-groups">
+            <!-- Populated by variant-bento.js -->
+          </div>
+          <p class="empty-state" id="tools-empty" hidden>No matching tools found.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2-Column Filterable Work History -->
+    <section class="bento-section" id="experience">
+      <div class="section-head section-head-inline">
+        <div>
+          <span class="mono section-kicker">03 / TRACK RECORD</span>
+          <h2>Work History</h2>
+        </div>
+        <span class="mono role-count" id="exp-count">Showing 9 of 9 roles</span>
+      </div>
+
+      <div class="pill-row exp-filter-row" id="exp-filters" role="group" aria-label="Filter experience">
+        <button class="filter-pill is-active" type="button" data-exp-cat="all">All Roles</button>
+        <button class="filter-pill" type="button" data-exp-cat="ecommerce">E-Commerce &amp; SEO</button>
+        <button class="filter-pill" type="button" data-exp-cat="web-media">Web Dev &amp; Media</button>
+        <button class="filter-pill" type="button" data-exp-cat="lead-data">Lead Gen &amp; Data</button>
+        <button class="filter-pill" type="button" data-exp-cat="operations">Operations</button>
+      </div>
+
+      <div class="exp-bento-grid" id="exp-grid">
+        <!-- Populated by variant-bento.js -->
+      </div>
+    </section>
+
+    <!-- Contact Strip -->
+    <section class="bento-section" id="contact">
+      <article class="bento-tile contact-strip-tile">
+        <div class="contact-strip-header">
+          <img class="contact-avatar" src="assets/profile-avatar.jpg" alt="Joshua D. Zuniega" width="52" height="52" />
+          <div>
+            <span class="mono section-kicker">04 / CONNECT</span>
+            <h2>Ready for Your Next Storefront or Technical Build</h2>
+            <p class="contact-sub">Philippines &bull; Remote-ready across US, UK, EU, and APAC time zones.</p>
+          </div>
+        </div>
+
+        <div class="contact-cards-grid">
+          <div class="mini-contact">
+            <span class="mini-label">Email</span>
+            <span class="mini-val mono">zuniegajoshua2@gmail.com</span>
+            <div class="mini-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:zuniegajoshua2@gmail.com">Email</a>
+              <button class="btn btn-outline btn-sm" type="button" data-copy="zuniegajoshua2@gmail.com">Copy</button>
+            </div>
+          </div>
+
+          <div class="mini-contact">
+            <span class="mini-label">WhatsApp</span>
+            <span class="mini-val mono">+639367705394</span>
+            <div class="mini-actions">
+              <a class="btn btn-primary btn-sm" href="https://wa.me/639367705394" target="_blank" rel="noopener noreferrer">Chat</a>
+              <button class="btn btn-outline btn-sm" type="button" data-copy="+639367705394">Copy</button>
+            </div>
+          </div>
+
+          <div class="mini-contact">
+            <span class="mini-label">Facebook</span>
+            <span class="mini-val mono">fb.com/juswanumber1</span>
+            <div class="mini-actions">
+              <a class="btn btn-primary btn-sm" href="https://www.facebook.com/juswanumber1" target="_blank" rel="noopener noreferrer">Profile</a>
+              <button class="btn btn-outline btn-sm" type="button" data-copy="https://www.facebook.com/juswanumber1">Copy</button>
+            </div>
+          </div>
+
+          <div class="mini-contact">
+            <span class="mini-label">Location</span>
+            <span class="mini-val">Philippines</span>
+            <p class="mini-note">Full-Time, Part-Time &amp; Project Contracts</p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="bento-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Joshua D. Zuniega &bull; Bento Studio Variation</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="variant-bento.js"></script>
+</body>
+</html>

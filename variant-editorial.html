@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Joshua D. Zuniega — Warm Editorial Split-Sidebar Resume Variation. E-Commerce Store Manager & Full-Stack Virtual Assistant." />
+  <title>Joshua D. Zuniega — Editorial Split Resume</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="variant-editorial.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <header class="util-bar" id="top">
+    <div class="container util-inner">
+      <div class="util-brand">
+        <span class="util-tag mono">CURRICULUM VITAE &bull; EDITORIAL EDITION</span>
+      </div>
+
+      <div class="util-actions">
+        <div class="variant-switcher" role="navigation" aria-label="Design variations">
+          <a class="variant-pill" href="index.html">Bento</a>
+          <a class="variant-pill" href="variant-classic.html">Classic</a>
+          <a class="variant-pill is-current" href="variant-editorial.html" aria-current="page">Editorial</a>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="btn btn-outline btn-sm print-btn" id="print-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span>Print / Save PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Split Sidebar + Main Editorial Column -->
+  <div class="container editorial-shell">
+    <aside class="sidebar" aria-label="Profile and Contact Sidebar">
+      <div class="sidebar-card">
+        <div class="avatar-wrap">
+          <img class="sidebar-avatar" src="assets/profile-avatar.jpg" alt="Portrait of Joshua D. Zuniega" width="92" height="92" />
+        </div>
+
+        <h1 class="sidebar-name">Joshua D. Zuniega</h1>
+        <p class="sidebar-title">E-Commerce Store Manager &amp; Full-Stack Virtual Assistant</p>
+
+        <div class="avail-badge">
+          <span class="avail-dot" aria-hidden="true"></span>
+          <span>Available for Remote Roles</span>
+        </div>
+
+        <p class="sidebar-summary">
+          Managing multi-platform storefronts across Etsy, Shopify, eBay, and Amazon FBA alongside full-stack web coding, QA analytics, media production, and B2B lead operations.
+        </p>
+
+        <div class="sidebar-block">
+          <h2 class="sidebar-heading">Direct Contact</h2>
+          <ul class="contact-list">
+            <li>
+              <div class="contact-item-top">
+                <span class="contact-kicker">Email</span>
+                <button class="copy-mini" type="button" data-copy="zuniegajoshua2@gmail.com">Copy</button>
+              </div>
+              <a class="contact-link mono" href="mailto:zuniegajoshua2@gmail.com">zuniegajoshua2@gmail.com</a>
+            </li>
+            <li>
+              <div class="contact-item-top">
+                <span class="contact-kicker">WhatsApp</span>
+                <button class="copy-mini" type="button" data-copy="+639367705394">Copy</button>
+              </div>
+              <a class="contact-link mono" href="https://wa.me/639367705394" target="_blank" rel="noopener noreferrer">+639367705394</a>
+            </li>
+            <li>
+              <div class="contact-item-top">
+                <span class="contact-kicker">Facebook</span>
+                <button class="copy-mini" type="button" data-copy="https://www.facebook.com/juswanumber1">Copy</button>
+              </div>
+              <a class="contact-link mono" href="https://www.facebook.com/juswanumber1" target="_blank" rel="noopener noreferrer">facebook.com/juswanumber1</a>
+            </li>
+            <li>
+              <div class="contact-item-top">
+                <span class="contact-kicker">Location</span>
+              </div>
+              <span class="contact-static">Philippines (Remote Worldwide)</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar-block">
+          <h2 class="sidebar-heading">Proficiency</h2>
+          <div class="sidebar-meters" id="sidebar-meters">
+            <!-- Populated by variant-editorial.js -->
+          </div>
+        </div>
+
+        <nav class="sidebar-block sidebar-anchors" aria-label="Quick section jump">
+          <h2 class="sidebar-heading">Sections</h2>
+          <a href="#competencies">Core Competencies</a>
+          <a href="#ecosystem">Ecosystem Flow</a>
+          <a href="#tools">Technical Tool Stack</a>
+          <a href="#experience">Experience Ledger</a>
+        </nav>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-col">
+      <!-- KPI Ribbon -->
+      <section class="kpi-ribbon" aria-label="Career Highlights">
+        <div class="kpi-item">
+          <span class="kpi-val">7+ Years</span>
+          <span class="kpi-lbl">Experience (2019–2026)</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-val">9</span>
+          <span class="kpi-lbl">Client Engagements</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-val">4</span>
+          <span class="kpi-lbl">Marketplaces</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-val">23+</span>
+          <span class="kpi-lbl">Tools &amp; Technologies</span>
+        </div>
+      </section>
+
+      <!-- Core Competencies -->
+      <section class="ed-section" id="competencies">
+        <div class="ed-section-head">
+          <span class="ed-eyebrow mono">Section 01</span>
+          <h2>Core Competencies</h2>
+        </div>
+
+        <div class="comp-grid" id="comp-grid">
+          <!-- Populated by variant-editorial.js -->
+        </div>
+      </section>
+
+      <!-- Interactive Ecosystem Flow -->
+      <section class="ed-section" id="ecosystem">
+        <div class="ed-section-head">
+          <span class="ed-eyebrow mono">Section 02</span>
+          <h2>E-Commerce Ecosystem Flow</h2>
+          <p class="ed-lead">Select a stage to inspect its operational workflows and integrated platforms.</p>
+        </div>
+
+        <div class="eco-card">
+          <div class="eco-steps" role="tablist" aria-label="Ecosystem Stages">
+            <button class="eco-step" type="button" role="tab" aria-selected="false" data-eco="sourcing">
+              <span class="step-num mono">01</span>
+              <span class="step-name">Sourcing &amp; Automation</span>
+            </button>
+            <span class="step-sep" aria-hidden="true">&rarr;</span>
+            <button class="eco-step is-active" type="button" role="tab" aria-selected="true" data-eco="operations">
+              <span class="step-num mono">02</span>
+              <span class="step-name">STORE OPERATIONS</span>
+            </button>
+            <span class="step-sep" aria-hidden="true">&larr;</span>
+            <button class="eco-step" type="button" role="tab" aria-selected="false" data-eco="design">
+              <span class="step-num mono">03</span>
+              <span class="step-name">Design &amp; Development</span>
+            </button>
+          </div>
+
+          <div class="eco-detail" id="eco-detail" role="tabpanel" aria-live="polite">
+            <!-- Populated by variant-editorial.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Searchable Technical Tool Stack -->
+      <section class="ed-section" id="tools">
+        <div class="ed-section-head">
+          <span class="ed-eyebrow mono">Section 03</span>
+          <h2>Technical Tool Stack</h2>
+        </div>
+
+        <div class="tools-card">
+          <div class="tools-controls">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <label class="sr-only" for="tool-search">Search tools</label>
+              <input id="tool-search" type="search" placeholder="Filter tools (e.g. eRank, AutoDS, Laravel, Figma)..." autocomplete="off" />
+            </div>
+            <div class="filter-row" id="tool-filters" role="group" aria-label="Tool category filter">
+              <button class="filter-chip is-active" type="button" data-tool-cat="all">All</button>
+              <button class="filter-chip" type="button" data-tool-cat="seo">E-Commerce &amp; SEO</button>
+              <button class="filter-chip" type="button" data-tool-cat="dropshipping">Dropshipping</button>
+              <button class="filter-chip" type="button" data-tool-cat="creative">Creative Media</button>
+              <button class="filter-chip" type="button" data-tool-cat="operations">Ops &amp; Lead Gen</button>
+              <button class="filter-chip" type="button" data-tool-cat="dev">Dev &amp; Infra</button>
+            </div>
+          </div>
+
+          <div class="tools-list" id="tools-list">
+            <!-- Populated by variant-editorial.js -->
+          </div>
+          <p class="empty-state" id="tools-empty" hidden>No matching tools found.</p>
+        </div>
+      </section>
+
+      <!-- Chronological Experience Ledger -->
+      <section class="ed-section" id="experience">
+        <div class="ed-section-head ed-head-split">
+          <div>
+            <span class="ed-eyebrow mono">Section 04</span>
+            <h2>Experience Ledger</h2>
+          </div>
+          <span class="ledger-count mono" id="exp-count">Showing 9 of 9 roles</span>
+        </div>
+
+        <div class="filter-row ledger-filters" id="exp-filters" role="group" aria-label="Filter experience by specialty">
+          <button class="filter-chip is-active" type="button" data-exp-cat="all">All Roles</button>
+          <button class="filter-chip" type="button" data-exp-cat="ecommerce">E-Commerce &amp; SEO</button>
+          <button class="filter-chip" type="button" data-exp-cat="web-media">Web Dev &amp; Media</button>
+          <button class="filter-chip" type="button" data-exp-cat="lead-data">Lead Gen &amp; Data</button>
+          <button class="filter-chip" type="button" data-exp-cat="operations">Operations</button>
+        </div>
+
+        <div class="ledger" id="exp-ledger">
+          <!-- Populated by variant-editorial.js -->
+        </div>
+      </section>
+
+      <footer class="ed-footer">
+        <span>&copy; 2026 Joshua D. Zuniega &bull; Warm Editorial Variation</span>
+        <a href="#top">Back to top &uarr;</a>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="variant-editorial.js"></script>
+</body>
+</html>
