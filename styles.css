@@ -62,7 +62,8 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-height) + 20px);
+  scroll-padding-top: 108px;
+  overflow-x: clip;
 }
 
 body {
@@ -74,6 +75,11 @@ body {
   background-color: var(--bg);
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.2s ease, color 0.2s ease;
+  overflow-x: clip;
+}
+
+section[id] {
+  scroll-margin-top: 108px;
 }
 
 h1, h2, h3, h4 {
@@ -95,6 +101,10 @@ a {
 button {
   font-family: inherit;
   cursor: pointer;
+}
+
+img {
+  max-width: 100%;
 }
 
 [hidden] {
@@ -151,7 +161,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  height: var(--header-height);
+  height: auto;
   background: rgba(248, 250, 252, 0.88);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -163,7 +173,7 @@ button {
 }
 
 .header-inner {
-  height: 100%;
+  height: var(--header-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -387,6 +397,10 @@ button {
   display: block;
 }
 
+.mobile-variant-bar {
+  display: none;
+}
+
 .mobile-drawer {
   border-top: 1px solid var(--border);
   background: var(--surface);
@@ -466,6 +480,10 @@ button {
   grid-template-columns: 1.32fr 0.88fr;
   gap: 44px;
   align-items: center;
+}
+
+.hero-content {
+  min-width: 0;
 }
 
 .availability-pill {
@@ -554,6 +572,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  max-width: 100%;
   padding: 6px 12px;
   border-radius: var(--radius-sm);
   background: rgba(15, 23, 42, 0.55);
@@ -561,6 +580,12 @@ button {
   color: #cbd5e1;
   font-size: 0.78rem;
   transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.copy-chip span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .copy-chip:hover {
@@ -577,6 +602,7 @@ button {
 
 /* Hero Snapshot Card */
 .hero-card {
+  min-width: 0;
   background: rgba(15, 27, 46, 0.78);
   border: 1px solid rgba(56, 189, 248, 0.22);
   border-radius: var(--radius-lg);
@@ -699,6 +725,7 @@ button {
 
 /* Cards */
 .card {
+  min-width: 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -843,6 +870,7 @@ button {
 }
 
 .eco-detail-panel {
+  min-width: 0;
   background: var(--surface-muted);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -1103,6 +1131,7 @@ button {
 
 .timeline-item {
   position: relative;
+  min-width: 0;
 }
 
 .timeline-dot {
@@ -1266,6 +1295,7 @@ button {
   box-shadow: var(--shadow-lg);
   font-size: 0.88rem;
   font-weight: 500;
+  word-break: break-word;
 }
 
 .toast svg {
@@ -1313,9 +1343,17 @@ button {
 }
 
 @media (max-width: 768px) {
-  .header-actions .variant-switcher,
   .print-btn {
     display: none;
+  }
+
+  .icon-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .search-box input {
+    font-size: 16px;
   }
 
   .hero-section {
@@ -1326,9 +1364,7 @@ button {
     padding: 56px 0;
   }
 
-  .competencies-grid,
-  .eco-detail-columns,
-  .contact-grid {
+  .eco-detail-columns {
     grid-template-columns: 1fr;
   }
 
@@ -1363,13 +1399,132 @@ button {
   .eco-connector .eco-arrow {
     transform: rotate(90deg);
   }
+}
 
-  .timeline {
-    padding-left: 22px;
+@media (max-width: 740px) {
+  .competencies-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-actions .variant-switcher {
+    display: none;
   }
 
+  .mobile-variant-bar {
+    display: flex;
+    justify-content: center;
+    padding: 7px 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  .brand-role {
+    display: none;
+  }
+
+  .hero-section {
+    padding: 34px 0 42px;
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .hero-identity {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .hero-avatar {
+    width: 64px;
+    height: 64px;
+  }
+
+  .hero-ctas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .hero-ctas .btn {
+    min-height: 44px;
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+
+  .hero-quick-copy {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .hero-quick-copy::-webkit-scrollbar {
+    display: none;
+  }
+
+  .copy-chip {
+    flex-shrink: 0;
+    min-height: 36px;
+  }
+
+  .snapshot-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .filter-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .filter-pills::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-pill {
+    flex-shrink: 0;
+    min-height: 36px;
+  }
+
+  .timeline {
+    padding-left: 0;
+  }
+
+  .timeline::before,
   .timeline-dot {
-    left: -21px;
+    display: none;
+  }
+
+  .timeline-card {
+    border-left: 3px solid var(--accent);
+  }
+
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-actions .btn {
+    min-height: 40px;
+    flex: 1;
+  }
+
+  .contact-heading-row {
+    flex-direction: column;
+    gap: 12px;
   }
 }
 
@@ -1378,27 +1533,36 @@ button {
     padding: 0 16px;
   }
 
-  .brand-role {
-    display: none;
+  .card {
+    padding: 20px;
   }
 
+  .exp-date {
+    white-space: normal;
+    font-size: 0.74rem;
+  }
+
+  .variant-switcher-mobile {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: calc(100vw - 32px);
+  }
+}
+
+@media (max-width: 340px) {
   .hero-identity {
     flex-direction: column;
     align-items: flex-start;
-    gap: 14px;
-  }
-
-  .hero-avatar {
-    width: 72px;
-    height: 72px;
   }
 
   .snapshot-grid {
     grid-template-columns: 1fr;
-  }
-
-  .card {
-    padding: 20px;
   }
 }
 

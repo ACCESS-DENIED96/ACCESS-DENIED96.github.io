@@ -55,23 +55,26 @@
   <div class="container editorial-shell">
     <aside class="sidebar" aria-label="Profile and Contact Sidebar">
       <div class="sidebar-card">
-        <div class="avatar-wrap">
-          <img class="sidebar-avatar" src="assets/profile-avatar.jpg" alt="Portrait of Joshua D. Zuniega" width="92" height="92" />
+        <div class="sidebar-intro">
+          <div class="avatar-wrap">
+            <img class="sidebar-avatar" src="assets/profile-avatar.jpg" alt="Portrait of Joshua D. Zuniega" width="92" height="92" />
+          </div>
+
+          <h1 class="sidebar-name">Joshua D. Zuniega</h1>
+          <p class="sidebar-title">E-Commerce Store Manager &amp; Full-Stack Virtual Assistant</p>
+
+          <div class="avail-badge">
+            <span class="avail-dot" aria-hidden="true"></span>
+            <span>Available for Remote Roles</span>
+          </div>
+
+          <p class="sidebar-summary">
+            Managing multi-platform storefronts across Etsy, Shopify, eBay, and Amazon FBA alongside full-stack web coding, QA analytics, media production, and B2B lead operations.
+          </p>
         </div>
 
-        <h1 class="sidebar-name">Joshua D. Zuniega</h1>
-        <p class="sidebar-title">E-Commerce Store Manager &amp; Full-Stack Virtual Assistant</p>
-
-        <div class="avail-badge">
-          <span class="avail-dot" aria-hidden="true"></span>
-          <span>Available for Remote Roles</span>
-        </div>
-
-        <p class="sidebar-summary">
-          Managing multi-platform storefronts across Etsy, Shopify, eBay, and Amazon FBA alongside full-stack web coding, QA analytics, media production, and B2B lead operations.
-        </p>
-
-        <div class="sidebar-block">
+        <div class="sidebar-details">
+          <div class="sidebar-block">
           <h2 class="sidebar-heading">Direct Contact</h2>
           <ul class="contact-list">
             <li>
@@ -111,13 +114,14 @@
           </div>
         </div>
 
-        <nav class="sidebar-block sidebar-anchors" aria-label="Quick section jump">
-          <h2 class="sidebar-heading">Sections</h2>
-          <a href="#competencies">Core Competencies</a>
-          <a href="#ecosystem">Ecosystem Flow</a>
-          <a href="#tools">Technical Tool Stack</a>
-          <a href="#experience">Experience Ledger</a>
-        </nav>
+          <nav class="sidebar-block sidebar-anchors" aria-label="Quick section jump">
+            <h2 class="sidebar-heading">Sections</h2>
+            <a href="#competencies">Core Competencies</a>
+            <a href="#ecosystem">Ecosystem Flow</a>
+            <a href="#tools">Technical Tool Stack</a>
+            <a href="#experience">Experience Ledger</a>
+          </nav>
+        </div>
       </div>
     </aside>
 
@@ -201,7 +205,7 @@
                 <line x1="21" y1="21" x2="16.65" y2="16.65"/>
               </svg>
               <label class="sr-only" for="tool-search">Search tools</label>
-              <input id="tool-search" type="search" placeholder="Filter tools (e.g. eRank, AutoDS, Laravel, Figma)..." autocomplete="off" />
+              <input id="tool-search" type="search" placeholder="Search tools (e.g. eRank, Laravel)..." autocomplete="off" />
             </div>
             <div class="filter-row" id="tool-filters" role="group" aria-label="Tool category filter">
               <button class="filter-chip is-active" type="button" data-tool-cat="all">All</button>
