@@ -21,7 +21,7 @@ window.RESUME_DATA = {
     { value: "7+ Years", label: "Cross-Functional Experience", note: "2019 – 2026" },
     { value: "9", label: "Client Engagements", note: "Full-Time, Part-Time & Projects" },
     { value: "4", label: "Major Marketplaces", note: "Etsy · Shopify · eBay · Amazon" },
-    { value: "23+", label: "Tools & Technologies", note: "SEO, Automation, Code & Media" }
+    { value: "30+", label: "Tools & Technologies", note: "SEO, Automation, AI, Code & Media" }
   ],
   competencies: [
     {
@@ -132,7 +132,7 @@ window.RESUME_DATA = {
         "Amazon FBA back-end logistics, order management protocols, and customer support",
         "Structured task tracking, team reporting, and CRM hygiene across client accounts"
       ],
-      tools: ["eRank", "Everbee", "Google Analytics", "Printify", "Printful", "Salesforce CRM", "ClickUp", "Hubstaff", "Excel Spreadsheets"]
+      tools: ["eRank", "Everbee", "Listadum", "Google Analytics", "Printify", "Printful", "Salesforce CRM", "ClickUp", "Hubstaff", "Excel Spreadsheets", "ChatGPT", "Claude AI"]
     },
     design: {
       title: "Design & Development",
@@ -145,14 +145,14 @@ window.RESUME_DATA = {
         "Commercial T-shirt designs, brand logos, background removal, and product mockups",
         "Multi-track video editing and post-production for product and portal media"
       ],
-      tools: ["HTML", "CSS", "JavaScript", "PHP", "Laravel", "Python", "Figma", "Adobe Photoshop", "Adobe Premiere Pro", "DaVinci Resolve", "Final Cut Pro"]
+      tools: ["HTML", "CSS", "JavaScript", "PHP", "Laravel", "Python", "Figma", "Adobe Photoshop", "Kittl", "Adobe Premiere Pro", "DaVinci Resolve", "Final Cut Pro", "Gemini", "Google Flow AI", "Antigravity"]
     }
   },
   toolGroups: [
     {
       id: "seo",
       label: "E-Commerce & SEO Analysis",
-      items: ["eRank", "Everbee", "Jungle Scout", "Keepa", "Helium 10", "Google Analytics"]
+      items: ["eRank", "Everbee", "Listadum", "Jungle Scout", "Keepa", "Helium 10", "Google Analytics"]
     },
     {
       id: "dropshipping",
@@ -162,7 +162,12 @@ window.RESUME_DATA = {
     {
       id: "creative",
       label: "Creative Media & Design",
-      items: ["Adobe Photoshop", "Adobe Premiere Pro", "DaVinci Resolve", "Final Cut Pro"]
+      items: ["Adobe Photoshop", "Kittl", "Adobe Premiere Pro", "DaVinci Resolve", "Final Cut Pro"]
+    },
+    {
+      id: "ai",
+      label: "AI, Automation & Agentic Workflows",
+      items: ["Gemini", "Google Flow AI", "ChatGPT", "Claude AI", "Antigravity"]
     },
     {
       id: "operations",
